@@ -22,4 +22,4 @@ HomeCtrl is based made from the words home and the English keyboard button Ctrl 
 
 It all started in 2007 when I made first attempts to have a PC exchanging data with an ATMEL microprocessor. During the next 4 years I developed the first HomeCtrl server software as a pure Java web project. Later I changed it to a Java server with similar program structure and a HTML/PHP/JS interface.
 
-In 2013 I started to completely rewrite the software to change the whole architecture. The result is the current version, which will probably also be the final one, so there will only be extensions and bug fixes.
+In 2013 I started to completely rewrite the software to change the whole architecture. It's based on an event bus as internal communication connection and the Com bundle as interface to actors, sensors and user interfaces. The result is the current version, which will probably also be the final one, so there will only be extensions and bug fixes.
