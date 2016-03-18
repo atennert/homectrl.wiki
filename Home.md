@@ -9,7 +9,7 @@ The system consists of three parts:
 
 So far everything communicates via HTTP and EnOcean. I only use EnOcean for sensors and it's only testing. Everything else uses HTTP to transmit values. This means it's quite easy to extend the system, but there's of course the lack of security that needs to be fixed. The communication is handled via the communication library (com), that I wrote.
 
-The server is a Java software, which uses an event bus. It reads the system configuration from a configuration file and attaches every configured element to the event bus. I choose this design to get a high level of extensibility. It's not necessary to touch the code for changing the configuration and if a new controller is needed, you usually extend/change the configuration (maybe add a new controller class before) and that's it :).
+The server is a Java software, which uses an event bus. It reads the system configuration from a configuration file and attaches every configured element to the event bus. I choose this design to get a high level of extensibility. It's not necessary to touch the code for changing the configuration and if a new controller is needed, you usually extend / change the configuration (maybe add a new controller class before) and that's it :).
 
 There are two kinds of elements, that can be written and instantiated:
 * Controllers - will use input data to control a certain actor (for instance take temperature values and control the heating depending on the value)
